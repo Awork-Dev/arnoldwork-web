@@ -452,6 +452,29 @@ HERRAMIENTAS += [
         ],
     },
     {
+        "pieza": "batidos",
+        "slug": "calculadora-batidos-proteina",
+        "grupo": "cuerpo",
+        "nombre": "Batido de proteína",
+        "titulo": "Calculadora de batidos de proteína: cuántos tomar al día",
+        "descripcion": "Calcula cuántos batidos de proteína en polvo necesitas según lo que ya comes, tu peso y tu objetivo. Sin registro y gratis.",
+        "h1": "Calculadora de batidos de proteína",
+        "intro": "Mete tu peso y cuánta proteína comes ya, y te digo cuántos batidos de proteína tomar al día para llegar a tu mínimo. Un suplemento para cubrir huecos, no para sustituir la comida.",
+        "articulo": """
+<h2>Cuándo tiene sentido un batido</h2>
+<p>Un batido de proteína es comida en polvo: <strong>sirve para completar</strong> la proteína que te falta, no para sustituir las comidas. Lo ideal es llegar al mínimo del día con comida real y usar el batido cuando no llegas, por falta de tiempo o de apetito.</p>
+<h2>Cuántos batidos al día</h2>
+<p>La calculadora resta a tu mínimo diario la proteína que ya comes y reparte lo que falta en batidos de 20, 25 o 30 g, según la etiqueta de tu producto. Con <strong>1 o 2 batidos</strong> al día suele bastar. Si necesitas más, es señal de que conviene comer más alimentos con proteína.</p>
+<h2>Cómo mirar la etiqueta</h2>
+<p>Lo que cuenta son los <strong>gramos de proteína por dosis</strong>, no los gramos de polvo. Un batido de suero o de caseína suele traer entre 20 y 25 g de proteína por dosis, pero cada marca es distinta. Fíjate también en los azúcares y en la lista de ingredientes si buscas algo sencillo.</p>
+""",
+        "faq": [
+            ("¿Un batido de proteína engorda más que la comida normal?", "Depende del día entero, no de un batido. Un batido de proteína con agua aporta unas 100 a 150 kcal, según la marca. Con leche o con fruta suben. Cuéntalo dentro de las calorías del día, como cualquier otra comida."),
+            ("¿Puedo tomar el batido antes o después de entrenar?", "Da igual que sea antes o después. Lo que más pesa es el total de proteína del día. Muchos lo toman después de entrenar porque es cómodo."),
+            ("¿Y si me sienta mal el batido?", "Prueba otra marca o un suero aislado, que tiene menos lactosa. Si sigue molestando, cubre el hueco con comida normal."),
+        ],
+    },
+    {
         "pieza": "fecha",
         "slug": "cuando-llegare-a-mi-peso",
         "grupo": "cuerpo",
@@ -495,7 +518,7 @@ HERRAMIENTAS += [
 ]
 
 _ORDEN = ["rm", "rpe", "subir", "nivel", "puntos", "discos", "calentamiento",
-          "macros", "proteina", "creatina", "grasa", "musculo", "fecha",
+          "macros", "proteina", "batidos", "creatina", "grasa", "musculo", "fecha",
           "test", "rutina", "cuaderno", "sustituto", "volumen", "descansos", "tempo"]
 assert sorted(_ORDEN) == sorted(h["pieza"] for h in HERRAMIENTAS)
 HERRAMIENTAS.sort(key=lambda h: _ORDEN.index(h["pieza"]))
@@ -510,6 +533,7 @@ _CORTOS = {'rm': '1RM',
             'calentamiento': 'Aproximaciones',
             'macros': 'Calorías y macros',
             'proteina': 'Proteína diaria',
+            'batidos': 'Batidos de proteína',
             'creatina': 'Creatina',
             'fecha': '¿Cuándo llegaré?',
             'test': 'Test de rutina',

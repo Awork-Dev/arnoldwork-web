@@ -1,0 +1,40 @@
+<div class="tool" id="batidos">
+  <h2>¿Cuánto batido de proteína necesito?</h2>
+  <p class="hint">Te digo cuántos batidos de proteína en polvo te conviene tomar para completar lo que te falta, según tu peso y tu objetivo. Un suplemento no sustituye la comida: va al final, para cubrir huecos.</p>
+  <div class="fields">
+    <div class="field">
+      <label for="baPeso">Tu peso (kg)</label>
+      <input id="baPeso" type="number" inputmode="decimal" min="30" max="250" step="0.5" value="80" data-sync="peso">
+    </div>
+    <div class="field">
+      <label for="baEdad">Edad</label>
+      <input id="baEdad" type="number" inputmode="numeric" min="15" max="95" step="1" value="30" data-sync="edad">
+    </div>
+    <div class="field">
+      <label for="baComida">Proteína que ya comes al día (g)</label>
+      <input id="baComida" type="number" inputmode="numeric" min="0" max="400" step="5" value="100">
+    </div>
+    <div class="field">
+      <label for="baPorBatido">Proteína por batido (g)</label>
+      <select id="baPorBatido" data-keep><option value="20">20</option><option value="25" selected>25</option><option value="30">30</option></select>
+    </div>
+  </div>
+  <div class="fields" style="margin-top:14px">
+    <div class="field wide">
+      <label for="baObj">Objetivo</label>
+      <select id="baObj" data-keep>
+        <option value="vol" selected>Ganar músculo</option>
+        <option value="def">Perder grasa sin perder músculo</option>
+        <option value="man">Mantenerme y entrenar</option>
+        <option value="sed">No entreno con pesas</option>
+      </select>
+    </div>
+  </div>
+  <div class="out">
+    <div class="big" id="baOut">—<small id="baSub"></small></div>
+    <table class="pct" id="baTabla" hidden><tbody></tbody></table>
+    <p class="vtxt" id="baTxt"></p>
+    <div class="acts"><button type="button" class="btn btn-ghost btn-sm" id="baShare">Compartir como imagen</button></div>
+    <p class="cta-line">¿Quieres ver cuánta proteína necesitas en total? <a href="/herramientas/calculadora-proteina/">Calculadora de proteína diaria →</a></p>
+  </div>
+</div>

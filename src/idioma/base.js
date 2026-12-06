@@ -50,7 +50,9 @@
     try { localStorage.setItem(CLAVE, l); } catch (e) {}
     document.documentElement.lang = l;
     var t = document.documentElement.dataset.awTitulo || (document.documentElement.dataset.awTitulo = document.title);
-    document.title = l === 'en' ? (traducir(t) || t) : t;
+    // El sufijo de marca («— ArnoldWork») no se traduce: se quita, se traduce el resto y se vuelve a poner.
+    var marca = ' — ArnoldWork', con = t.slice(-marca.length) === marca, base = con ? t.slice(0, -marca.length) : t;
+    document.title = l === 'en' ? ((traducir(base) || base) + (con ? marca : '')) : t;
     recorrer(document.body);
     document.querySelectorAll('[data-idioma]').forEach(function(b){
       if (b.closest('.idiomas')) b.setAttribute('aria-pressed', String(b.dataset.idioma === l));

@@ -56,7 +56,7 @@
  "Una nota por honestidad, igual que en el libro: esta web y sus herramientas están construidas con ayuda de inteligencia artificial. Los años de sala, el criterio y las decisiones son míos.": "A note in the interest of honesty, same as in the book: this website and its tools were built with the help of artificial intelligence. The years in the gym, the judgement and the decisions are mine.",
  "Todo esto es gratis. De verdad.": "All of this is free. Really.",
  "Sin registro, sin correo obligatorio y sin letra pequeña. Ábrelo en el móvil entre series y úsalo todo lo que quieras.": "No sign-up, no mandatory email and no fine print. Open it on your phone between sets and use it as much as you like.",
- "20 herramientas": "20 tools",
+ "21 herramientas": "21 tools",
  "Tu rutina, tu máximo, calorías y macros, si toca subir peso, un cuaderno que exporta a PDF y a tu calendario, y mucho más.": "Your routine, your max, calories and macros, whether it's time to add weight, a log that exports to PDF and to your calendar, and much more.",
  "Abrir →": "Open →",
  "Cada semana": "Every week",
@@ -202,7 +202,7 @@
  "ArnoldWork · entrena y transfórmate": "ArnoldWork · train and transform",
  "ArnoldWork Dev · Webs y automatización para negocios": "ArnoldWork Dev · Websites and automation for businesses",
  "Todo lo que estás viendo lo hemos diseñado, programado y automatizado nosotros:": "Everything you are seeing we designed, programmed and automated ourselves:",
- "20 herramientas, un juego con ranking mundial, un chat que llega directo al móvil y un vigilante que revisa la web día y noche": "20 tools, a game with a world ranking, a chat that goes straight to your phone and a watchdog that checks the site day and night",
+ "21 herramientas, un juego con ranking mundial, un chat que llega directo al móvil y un vigilante que revisa la web día y noche": "21 tools, a game with a world ranking, a chat that goes straight to your phone and a watchdog that checks the site day and night",
  ". Sabemos hacerlo y sabemos dejarlo funcionando. Lo mismo, a medida, para tu gimnasio, tu tienda, tu clínica, tu restaurante o tu empresa.": ". We know how to build it and how to keep it running. The same, tailored, for your gym, your shop, your clinic, your restaurant or your company.",
  "Webs que venden": "Websites that sell",
  "Rápidas, pensadas para el móvil y preparadas para Google. Con tu marca, tus textos y un botón que convierta visitas en clientes.": "Fast, designed for phones and ready for Google. With your brand, your texts and a button that turns visits into customers.",
@@ -214,7 +214,7 @@
  "Calculadoras, zonas de clientes, apps instalables e incluso un juego con tu marca para que la gente vuelva y te comparta.": "Calculators, customer areas, installable apps and even a game with your brand so people come back and share it.",
  "La prueba la tienes delante": "The proof is right in front of you",
  "Web propia, rápida y que funciona sin conexión": "Your own fast website that works offline",
- "20 herramientas y un juego con ranking y retos entre amigos": "20 tools and a game with a ranking and challenges between friends",
+ "21 herramientas y un juego con ranking y retos entre amigos": "21 tools and a game with a ranking and challenges between friends",
  "Chat de contacto que llega al móvil en segundos": "Contact chat that reaches your phone in seconds",
  "Vigilante automático que revisa todo cada 30 minutos": "Automatic watchdog that checks everything every 30 minutes",
  "Botones para compartir por WhatsApp, Telegram y correo": "Buttons to share via WhatsApp, Telegram and email",
@@ -300,7 +300,7 @@
  "Enviar": "Send",
  "English": "Español",
  "gratis": "free",
- "Veinte herramientas para lo que se pregunta cada día en la sala de pesas, hechas por un usuario del gimnasio para todos los demás. Sin registro, sin correo y sin pagar nada: abre, usa y cierra. Funcionan desde el móvil, con el teléfono apoyado en el banco, y lo que escribes se queda en tu teléfono.": "Twenty tools for the questions people ask every day in the weight room, made by a gym user for everyone else. No sign-up, no email and no payment: open, use, close. They work from your phone, with the phone resting on the bench, and what you type stays on your phone.",
+ "21 herramientas para lo que se pregunta cada día en la sala de pesas, hechas por un usuario del gimnasio para todos los demás. Sin registro, sin correo y sin pagar nada: abre, usa y cierra. Funcionan desde el móvil, con el teléfono apoyado en el banco, y lo que escribes se queda en tu teléfono.": "21 tools for the questions people ask every day in the weight room, made by a gym user for everyone else. No sign-up, no email and no payment: open, use, close. They work from your phone, with the phone resting on the bench, and what you type stays on your phone.",
  "Tu cuaderno de entreno": "Your training log",
  "Apunta tus series por grupo muscular y sácalas en PDF o pásalas a tu calendario.": "Log your sets by muscle group and export them to PDF or send them to your calendar.",
  "Fuerza": "Strength",
@@ -389,7 +389,7 @@
  "Cada 4 a 8 semanas, o cuando notes que los pesos de la tabla se te han quedado cortos. Usa siempre el mismo ejercicio y una serie hecha con buena técnica.": "Every 4 to 8 weeks, or when you notice the weights in the table have become too light. Always use the same exercise and a set done with good technique.",
  "¿Te ha servido? Pásasela a tu compañero de banco": "Did it help? Pass it on to your bench partner",
  "🏋️ Más herramientas de fuerza": "🏋️ More strength tools",
- "Ver las 20 herramientas →": "See all 20 tools →",
+ "Ver las 21 herramientas →": "See all 21 tools →",
  "Calculadora de calorías y macros": "Calories and macros calculator",
  "Cuánto comer al día según tu objetivo y cómo repartirlo en proteína, hidratos y grasa. Es un punto de partida: pésate dos semanas y ajusta según lo que pase.": "How much to eat each day for your goal and how to split it into protein, carbs and fat. It's a starting point: weigh yourself for two weeks and adjust based on what happens.",
  "Te calculo cuánto comer al día según tu objetivo y cómo repartirlo en proteína, hidratos y grasa. Usa la fórmula de Mifflin-St Jeor, la más fiable de las sencillas. Es un punto de partida: pésate dos semanas y ajusta según lo que pase.": "I calculate how much to eat each day for your goal and how to split it into protein, carbs and fat. It uses the Mifflin-St Jeor formula, the most reliable of the simple ones. It's a starting point: weigh yourself for two weeks and adjust based on what happens.",
@@ -1505,7 +1505,52 @@
  "Rutina a medida: cuerpo completo, 2 días": "Custom routine: full body, 2 days",
  "Rutina a medida: torso y pierna, 4 días": "Custom routine: upper and lower, 4 days",
  "Rutina a medida: empuje, tirón y pierna": "Custom routine: push, pull and legs",
- "Empezar en HeavyWork →": "Start in HeavyWork →"
+ "Empezar en HeavyWork →": "Start in HeavyWork →",
+ "¿Cuánto batido de proteína necesito?": "How much protein shake do I need?",
+ "Te digo cuántos batidos de proteína en polvo te conviene tomar para completar lo que te falta, según tu peso y tu objetivo. Un suplemento no sustituye la comida: va al final, para cubrir huecos.": "I tell you how many protein powder shakes to take to cover what you're missing, based on your weight and goal. A supplement doesn't replace food: it goes last, to fill gaps.",
+ "Proteína que ya comes al día (g)": "Protein you already eat per day (g)",
+ "Proteína por batido (g)": "Protein per shake (g)",
+ "¿Quieres ver cuánta proteína necesitas en total?": "Want to see how much protein you need in total?",
+ "Calculadora de proteína diaria →": "Daily protein calculator →",
+ "Batido de proteína": "Protein shake",
+ "Batidos de proteína": "Protein shakes",
+ "Calculadora de batidos de proteína: cuántos tomar al día": "Protein shake calculator: how many to have a day",
+ "Calculadora de batidos de proteína": "Protein shake calculator",
+ "Calcula cuántos batidos de proteína en polvo necesitas según lo que ya comes, tu peso y tu objetivo. Sin registro y gratis.": "Calculate how many protein powder shakes you need based on what you already eat, your weight and your goal. Free, no sign-up.",
+ "Mete tu peso y cuánta proteína comes ya, y te digo cuántos batidos de proteína tomar al día para llegar a tu mínimo. Un suplemento para cubrir huecos, no para sustituir la comida.": "Enter your weight and how much protein you already eat, and I'll tell you how many protein shakes to have per day to reach your minimum. A supplement to fill gaps, not to replace food.",
+ "Cuándo tiene sentido un batido": "When a shake makes sense",
+ "Un batido de proteína es comida en polvo:": "A protein shake is powdered food:",
+ "sirve para completar": "it helps you fill the gap",
+ "la proteína que te falta, no para sustituir las comidas. Lo ideal es llegar al mínimo del día con comida real y usar el batido cuando no llegas, por falta de tiempo o de apetito.": "the protein you're missing, not to replace meals. Ideally you reach your daily minimum with real food and use the shake when you fall short, due to lack of time or appetite.",
+ "Cuántos batidos al día": "How many shakes a day",
+ "La calculadora resta a tu mínimo diario la proteína que ya comes y reparte lo que falta en batidos de 20, 25 o 30 g, según la etiqueta de tu producto. Con": "The calculator subtracts the protein you already eat from your daily minimum and splits what's left into shakes of 20, 25 or 30 g, according to your product's label. With",
+ "1 o 2 batidos": "1 or 2 shakes",
+ "al día suele bastar. Si necesitas más, es señal de que conviene comer más alimentos con proteína.": "a day is usually enough. If you need more, it's a sign to eat more protein-rich foods.",
+ "Cómo mirar la etiqueta": "How to read the label",
+ "Lo que cuenta son los": "What counts is the",
+ "gramos de proteína por dosis": "grams of protein per serving",
+ ", no los gramos de polvo. Un batido de suero o de caseína suele traer entre 20 y 25 g de proteína por dosis, pero cada marca es distinta. Fíjate también en los azúcares y en la lista de ingredientes si buscas algo sencillo.": ", not the grams of powder. A whey or casein shake usually has between 20 and 25 g of protein per serving, but every brand is different. Also check the sugars and the ingredient list if you want something simple.",
+ "¿Un batido de proteína engorda más que la comida normal?": "Does a protein shake make you gain more than normal food?",
+ "Depende del día entero, no de un batido. Un batido de proteína con agua aporta unas 100 a 150 kcal, según la marca. Con leche o con fruta suben. Cuéntalo dentro de las calorías del día, como cualquier otra comida.": "It depends on the whole day, not on one shake. A protein shake made with water gives about 100 to 150 kcal, depending on the brand. With milk or fruit it goes up. Count it within your daily calories, like any other meal.",
+ "¿Puedo tomar el batido antes o después de entrenar?": "Can I have the shake before or after training?",
+ "Da igual que sea antes o después. Lo que más pesa es el total de proteína del día. Muchos lo toman después de entrenar porque es cómodo.": "It matters little whether it's before or after. What counts most is your total protein for the day. Many people have it after training because it's convenient.",
+ "¿Y si me sienta mal el batido?": "What if the shake doesn't agree with me?",
+ "Prueba otra marca o un suero aislado, que tiene menos lactosa. Si sigue molestando, cubre el hueco con comida normal.": "Try another brand or an isolate whey, which has less lactose. If it still bothers you, cover the gap with normal food.",
+ "Mis batidos de proteína": "My protein shakes",
+ "Con la comida de hoy ya llegas al mínimo": "With today's food you already reach the minimum",
+ "Ninguno": "None",
+ "Lo que ya comes": "What you already eat",
+ "con la comida": "from food",
+ "Lo que falta": "What's missing",
+ "lo que cubren los batidos": "what the shakes cover",
+ "Con la comida ya llegas a": "With your food you already reach",
+ ". No necesitas batidos: son solo una forma cómoda de sumar proteína.": ". You don't need shakes: they're just a convenient way to add protein.",
+ "Te faltan solo": "You need only",
+ ", menos de medio batido. Con un poco más de comida normal (un yogur, un huevo, unas legumbres) llegas.": ", less than half a shake. With a little more normal food (a yogurt, an egg, some pulses) you get there.",
+ "Más de 2 batidos al día ya es mucho polvo: suele salir mejor subir la comida real.": "More than 2 shakes a day is already a lot of powder: it's usually better to increase real food.",
+ "Un batido no sustituye la comida. Mira la etiqueta: lo que cuenta son los gramos de": "A shake doesn't replace food. Check the label: what counts is the grams of",
+ "proteína": "protein",
+ "por dosis, no los gramos de polvo.": "per serving, not the grams of powder."
 };
   var R = [
  [
@@ -1951,6 +1996,34 @@
  [
   "^(\\d+) días$",
   "$1 days"
+ ],
+ [
+  "^(\\d+) batidos al día$",
+  "$1 shakes a day"
+ ],
+ [
+  "^1 batido al día$",
+  "1 shake a day"
+ ],
+ [
+  "^para llegar a (\\d+) g al día · (\\d+) g por batido$",
+  "to reach $1 g a day · $2 g per shake"
+ ],
+ [
+  "^para tu mínimo\\. Con (\\d+) batidos de (\\d+) g los cubres\\. Entre comidas o después de entrenar, como te venga mejor\\.$",
+  "to reach your minimum. With $1 shakes of $2 g you cover it. Between meals or after training, whichever suits you."
+ ],
+ [
+  "^para tu mínimo\\. Con 1 batido de (\\d+) g los cubres\\. Entre comidas o después de entrenar, como te venga mejor\\.$",
+  "to reach your minimum. With 1 shake of $1 g you cover it. Between meals or after training, whichever suits you."
+ ],
+ [
+  "^Mínimo de proteína al día: (\\d+) g$",
+  "Daily protein minimum: $1 g"
+ ],
+ [
+  "^Cada batido aporta (\\d+) g de proteína\\.$",
+  "Each shake gives $1 g of protein."
  ]
 ];
   var RR = R.map(function(r){ return [new RegExp(r[0]), r[1]]; });
@@ -2000,7 +2073,9 @@
     try { localStorage.setItem(CLAVE, l); } catch (e) {}
     document.documentElement.lang = l;
     var t = document.documentElement.dataset.awTitulo || (document.documentElement.dataset.awTitulo = document.title);
-    document.title = l === 'en' ? (traducir(t) || t) : t;
+    // El sufijo de marca («— ArnoldWork») no se traduce: se quita, se traduce el resto y se vuelve a poner.
+    var marca = ' — ArnoldWork', con = t.slice(-marca.length) === marca, base = con ? t.slice(0, -marca.length) : t;
+    document.title = l === 'en' ? ((traducir(base) || base) + (con ? marca : '')) : t;
     recorrer(document.body);
     document.querySelectorAll('[data-idioma]').forEach(function(b){
       if (b.closest('.idiomas')) b.setAttribute('aria-pressed', String(b.dataset.idioma === l));

@@ -1587,6 +1587,38 @@
     tarjeta({ titulo: 'Mi proteína diaria', grande: ultPr.lo + '-' + ultPr.hi + ' g', sub: 'Al día, ' + ultPr.obj, lineas: ['Repartida en varias comidas.'], archivo: 'mi-proteina-arnoldwork.png' });
   });
 
+  /* ---------- batidos de proteína (suplemento) ---------- */
+  var ultBa = null;
+  function calcBatidos(){
+    var p = num('baPeso'), edad = num('baEdad'), ya = Math.max(0, num('baComida') || 0), pb = parseInt($('baPorBatido').value, 10) || 25, o = PROT[$('baObj').value] || PROT.vol;
+    var out = $('baOut'), sub = $('baSub'), tabla = $('baTabla'), txt = $('baTxt');
+    tabla.hidden = true; txt.textContent = ''; ultBa = null;
+    if(!(p > 0)){ out.textContent = '—'; out.appendChild(sub); sub.textContent = 'Mete tu peso'; return; }
+    var extra = edad >= 50 ? 0.2 : 0;   // mismo mínimo diario que la calculadora de proteína
+    var lo = Math.round(p * (o[0] + extra) / 5) * 5;
+    var falta = Math.max(0, lo - ya), n = Math.round(falta / pb);
+    out.textContent = n === 0 ? 'Ninguno' : n === 1 ? '1 batido al día' : n + ' batidos al día'; out.appendChild(sub);
+    sub.textContent = falta > 0 ? 'para llegar a ' + lo + ' g al día · ' + pb + ' g por batido' : 'Con la comida de hoy ya llegas al mínimo';
+    var tb = tabla.querySelector('tbody'); tb.innerHTML = '';
+    var fila = function(a, b, c){ var tr = document.createElement('tr'); [a, b, c].forEach(function(v){ var td = document.createElement('td'); td.textContent = v; tr.appendChild(td); }); tb.appendChild(tr); };
+    fila('Mínimo del día', lo + ' g', 'lo que no debería faltar');
+    fila('Lo que ya comes', ya + ' g', 'con la comida');
+    fila('Lo que falta', falta + ' g', 'lo que cubren los batidos');
+    tabla.hidden = false;
+    if(falta === 0) txt.innerHTML = 'Con la comida ya llegas a <strong>' + lo + ' g</strong>. No necesitas batidos: son solo una forma cómoda de sumar proteína.';
+    else if(n === 0) txt.innerHTML = 'Te faltan solo <strong>' + falta + ' g</strong>, menos de medio batido. Con un poco más de comida normal (un yogur, un huevo, unas legumbres) llegas.';
+    else txt.innerHTML = 'Te faltan <strong>' + falta + ' g</strong> para tu mínimo. Con ' + n + ' batido' + (n > 1 ? 's' : '') + ' de ' + pb + ' g los cubres. Entre comidas o después de entrenar, como te venga mejor.' +
+      (n > 2 ? '<br>Más de 2 batidos al día ya es mucho polvo: suele salir mejor subir la comida real.' : '');
+    txt.innerHTML += '<br><br>Un batido no sustituye la comida. Mira la etiqueta: lo que cuenta son los gramos de <strong>proteína</strong> por dosis, no los gramos de polvo.';
+    ultBa = { lo: lo, n: n, pb: pb };
+  }
+  reg(calcBatidos, ['baPeso', 'baEdad', 'baComida', 'baPorBatido', 'baObj']);
+  on('baShare', 'click', function(){
+    if(!ultBa) return;
+    tarjeta({ titulo: 'Mis batidos de proteína', grande: ultBa.n === 0 ? 'Ninguno' : ultBa.n === 1 ? '1 batido al día' : ultBa.n + ' batidos al día',
+      sub: 'Mínimo de proteína al día: ' + ultBa.lo + ' g', lineas: ['Cada batido aporta ' + ultBa.pb + ' g de proteína.'], archivo: 'mis-batidos-arnoldwork.png' });
+  });
+
   /* ---------- ¿cuándo llegaré a mi peso? ---------- */
   var RITMOS = { s: [0.5, 0.25], n: [0.75, 0.35], r: [1, 0.5] };   // % del peso por semana: [perder, ganar]
   var ultFe = null;
