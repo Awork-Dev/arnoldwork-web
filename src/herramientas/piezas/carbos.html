@@ -1,0 +1,35 @@
+<div class="tool" id="carbos">
+  <h2>¿Cuántos carbohidratos me faltan?</h2>
+  <p class="hint">Según tu peso y tu tipo de entreno, te digo cuántos gramos de carbohidratos necesitas al día y cuántas tomas de suplemento cubren lo que te falta. La comida va primero.</p>
+  <div class="fields">
+    <div class="field">
+      <label for="chPeso">Tu peso (kg)</label>
+      <input id="chPeso" type="number" inputmode="decimal" min="30" max="250" step="0.5" value="80" data-sync="peso">
+    </div>
+    <div class="field">
+      <label for="chComida">Carbohidratos que ya comes al día (g)</label>
+      <input id="chComida" type="number" inputmode="numeric" min="0" max="800" step="5" value="200">
+    </div>
+    <div class="field">
+      <label for="chPorToma">Carbohidratos por toma (g)</label>
+      <select id="chPorToma" data-keep><option value="20">20</option><option value="30" selected>30</option><option value="40">40</option><option value="60">60</option></select>
+    </div>
+  </div>
+  <div class="fields" style="margin-top:14px">
+    <div class="field wide">
+      <label for="chAct">Tu entreno</label>
+      <select id="chAct" data-keep>
+        <option value="gym" selected>Pesas unos 60 minutos</option>
+        <option value="dia">Deporte a diario, de 1 a 3 horas</option>
+        <option value="res">Resistencia intensa, varias horas al día</option>
+      </select>
+    </div>
+  </div>
+  <div class="out">
+    <div class="big" id="chOut">—<small id="chSub"></small></div>
+    <table class="pct" id="chTabla" hidden><tbody></tbody></table>
+    <p class="vtxt" id="chTxt"></p>
+    <div class="acts"><button type="button" class="btn btn-ghost btn-sm" id="chShare">Compartir como imagen</button></div>
+    <p class="cta-line">¿Quieres ver tu proteína y tus batidos? <a href="/herramientas/calculadora-batidos-proteina/">Calculadora de batidos de proteína →</a></p>
+  </div>
+</div>

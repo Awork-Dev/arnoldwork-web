@@ -56,7 +56,7 @@
  "Una nota por honestidad, igual que en el libro: esta web y sus herramientas están construidas con ayuda de inteligencia artificial. Los años de sala, el criterio y las decisiones son míos.": "A note in the interest of honesty, same as in the book: this website and its tools were built with the help of artificial intelligence. The years in the gym, the judgement and the decisions are mine.",
  "Todo esto es gratis. De verdad.": "All of this is free. Really.",
  "Sin registro, sin correo obligatorio y sin letra pequeña. Ábrelo en el móvil entre series y úsalo todo lo que quieras.": "No sign-up, no mandatory email and no fine print. Open it on your phone between sets and use it as much as you like.",
- "21 herramientas": "21 tools",
+ "22 herramientas": "22 tools",
  "Tu rutina, tu máximo, calorías y macros, si toca subir peso, un cuaderno que exporta a PDF y a tu calendario, y mucho más.": "Your routine, your max, calories and macros, whether it's time to add weight, a log that exports to PDF and to your calendar, and much more.",
  "Abrir →": "Open →",
  "Cada semana": "Every week",
@@ -202,7 +202,7 @@
  "ArnoldWork · entrena y transfórmate": "ArnoldWork · train and transform",
  "ArnoldWork Dev · Webs y automatización para negocios": "ArnoldWork Dev · Websites and automation for businesses",
  "Todo lo que estás viendo lo hemos diseñado, programado y automatizado nosotros:": "Everything you are seeing we designed, programmed and automated ourselves:",
- "21 herramientas, un juego con ranking mundial, un chat que llega directo al móvil y un vigilante que revisa la web día y noche": "21 tools, a game with a world ranking, a chat that goes straight to your phone and a watchdog that checks the site day and night",
+ "22 herramientas, un juego con ranking mundial, un chat que llega directo al móvil y un vigilante que revisa la web día y noche": "22 tools, a game with a world ranking, a chat that goes straight to your phone and a watchdog that checks the site day and night",
  ". Sabemos hacerlo y sabemos dejarlo funcionando. Lo mismo, a medida, para tu gimnasio, tu tienda, tu clínica, tu restaurante o tu empresa.": ". We know how to build it and how to keep it running. The same, tailored, for your gym, your shop, your clinic, your restaurant or your company.",
  "Webs que venden": "Websites that sell",
  "Rápidas, pensadas para el móvil y preparadas para Google. Con tu marca, tus textos y un botón que convierta visitas en clientes.": "Fast, designed for phones and ready for Google. With your brand, your texts and a button that turns visits into customers.",
@@ -214,7 +214,7 @@
  "Calculadoras, zonas de clientes, apps instalables e incluso un juego con tu marca para que la gente vuelva y te comparta.": "Calculators, customer areas, installable apps and even a game with your brand so people come back and share it.",
  "La prueba la tienes delante": "The proof is right in front of you",
  "Web propia, rápida y que funciona sin conexión": "Your own fast website that works offline",
- "21 herramientas y un juego con ranking y retos entre amigos": "21 tools and a game with a ranking and challenges between friends",
+ "22 herramientas y un juego con ranking y retos entre amigos": "22 tools and a game with a ranking and challenges between friends",
  "Chat de contacto que llega al móvil en segundos": "Contact chat that reaches your phone in seconds",
  "Vigilante automático que revisa todo cada 30 minutos": "Automatic watchdog that checks everything every 30 minutes",
  "Botones para compartir por WhatsApp, Telegram y correo": "Buttons to share via WhatsApp, Telegram and email",
@@ -300,7 +300,7 @@
  "Enviar": "Send",
  "English": "Español",
  "gratis": "free",
- "21 herramientas para lo que se pregunta cada día en la sala de pesas, hechas por un usuario del gimnasio para todos los demás. Sin registro, sin correo y sin pagar nada: abre, usa y cierra. Funcionan desde el móvil, con el teléfono apoyado en el banco, y lo que escribes se queda en tu teléfono.": "21 tools for the questions people ask every day in the weight room, made by a gym user for everyone else. No sign-up, no email and no payment: open, use, close. They work from your phone, with the phone resting on the bench, and what you type stays on your phone.",
+ "22 herramientas para lo que se pregunta cada día en la sala de pesas, hechas por un usuario del gimnasio para todos los demás. Sin registro, sin correo y sin pagar nada: abre, usa y cierra. Funcionan desde el móvil, con el teléfono apoyado en el banco, y lo que escribes se queda en tu teléfono.": "22 tools for the questions people ask every day in the weight room, made by a gym user for everyone else. No sign-up, no email and no payment: open, use, close. They work from your phone, with the phone resting on the bench, and what you type stays on your phone.",
  "Tu cuaderno de entreno": "Your training log",
  "Apunta tus series por grupo muscular y sácalas en PDF o pásalas a tu calendario.": "Log your sets by muscle group and export them to PDF or send them to your calendar.",
  "Fuerza": "Strength",
@@ -389,7 +389,7 @@
  "Cada 4 a 8 semanas, o cuando notes que los pesos de la tabla se te han quedado cortos. Usa siempre el mismo ejercicio y una serie hecha con buena técnica.": "Every 4 to 8 weeks, or when you notice the weights in the table have become too light. Always use the same exercise and a set done with good technique.",
  "¿Te ha servido? Pásasela a tu compañero de banco": "Did it help? Pass it on to your bench partner",
  "🏋️ Más herramientas de fuerza": "🏋️ More strength tools",
- "Ver las 21 herramientas →": "See all 21 tools →",
+ "Ver las 22 herramientas →": "See all 22 tools →",
  "Calculadora de calorías y macros": "Calories and macros calculator",
  "Cuánto comer al día según tu objetivo y cómo repartirlo en proteína, hidratos y grasa. Es un punto de partida: pésate dos semanas y ajusta según lo que pase.": "How much to eat each day for your goal and how to split it into protein, carbs and fat. It's a starting point: weigh yourself for two weeks and adjust based on what happens.",
  "Te calculo cuánto comer al día según tu objetivo y cómo repartirlo en proteína, hidratos y grasa. Usa la fórmula de Mifflin-St Jeor, la más fiable de las sencillas. Es un punto de partida: pésate dos semanas y ajusta según lo que pase.": "I calculate how much to eat each day for your goal and how to split it into protein, carbs and fat. It uses the Mifflin-St Jeor formula, the most reliable of the simple ones. It's a starting point: weigh yourself for two weeks and adjust based on what happens.",
@@ -1550,7 +1550,47 @@
  "Más de 2 batidos al día ya es mucho polvo: suele salir mejor subir la comida real.": "More than 2 shakes a day is already a lot of powder: it's usually better to increase real food.",
  "Un batido no sustituye la comida. Mira la etiqueta: lo que cuenta son los gramos de": "A shake doesn't replace food. Check the label: what counts is the grams of",
  "proteína": "protein",
- "por dosis, no los gramos de polvo.": "per serving, not the grams of powder."
+ "por dosis, no los gramos de polvo.": "per serving, not the grams of powder.",
+ "¿Cuántos carbohidratos me faltan?": "How many carbs do I need?",
+ "Según tu peso y tu tipo de entreno, te digo cuántos gramos de carbohidratos necesitas al día y cuántas tomas de suplemento cubren lo que te falta. La comida va primero.": "Based on your weight and type of training, I tell you how many grams of carbohydrate you need per day and how many supplement servings cover what's missing. Food comes first.",
+ "Carbohidratos que ya comes al día (g)": "Carbs you already eat per day (g)",
+ "Carbohidratos por toma (g)": "Carbs per serving (g)",
+ "Tu entreno": "Your training",
+ "Pesas unos 60 minutos": "Weights for about 60 minutes",
+ "Deporte a diario, de 1 a 3 horas": "Sport every day, 1 to 3 hours",
+ "Resistencia intensa, varias horas al día": "Intense endurance, several hours a day",
+ "¿Quieres ver tu proteína y tus batidos?": "Want to see your protein and shakes?",
+ "Calculadora de batidos de proteína →": "Protein shake calculator →",
+ "Carbohidratos como suplemento": "Carbs as a supplement",
+ "Carbohidratos": "Carbs",
+ "Calculadora de carbohidratos como suplemento: cuántos gramos te faltan": "Carb supplement calculator: how many grams you're missing",
+ "Calcula cuántos gramos de carbohidratos te faltan al día según tu peso y tu entreno, y cuántas tomas de suplemento necesitas. Gratis y sin registro.": "Calculate how many grams of carbs you're missing per day based on your weight and training, and how many supplement servings you need. Free, no sign-up.",
+ "Calculadora de carbohidratos como suplemento": "Carb supplement calculator",
+ "Mete tu peso, tu tipo de entreno y lo que ya comes, y te digo cuántos gramos de carbohidratos necesitas al día y cuántas tomas de suplemento cubren lo que falta. Sin polvos mágicos: la comida primero.": "Enter your weight, your training and what you already eat, and I'll tell you how many grams of carbs you need per day and how many supplement servings cover what's missing. No magic powders: food comes first.",
+ "Cuántos carbohidratos al día": "How many carbs a day",
+ "Según tu entreno, la ACSM y la ISSN recomiendan entre": "Depending on your training, the ACSM and the ISSN recommend between",
+ "3 y 5 g por kilo al día": "3 and 5 g per kilo a day",
+ "si entrenas con pesas unos 60 minutos, y entre": "if you lift weights for about 60 minutes, and between",
+ "5 y 7 g por kilo": "5 and 7 g per kilo",
+ "si haces deporte a diario de 1 a 3 horas. Es un rango: la calculadora usa el mínimo.": "if you do sport every day for 1 to 3 hours. It's a range: the calculator uses the minimum.",
+ "Cuándo tiene sentido el suplemento": "When the supplement makes sense",
+ "La comida cubre casi siempre los carbohidratos: arroz, pasta, pan, patata, legumbres o fruta. Un suplemento (dextrosa o maltodextrina) solo ayuda si te cuesta llegar a la cifra o si quieres energía rápida alrededor del entreno.": "Food almost always covers your carbs: rice, pasta, bread, potato, pulses or fruit. A supplement (dextrose or maltodextrin) only helps if you struggle to reach the number or want quick energy around training.",
+ "Cómo tomarlos": "How to take them",
+ "Si los tomas, lo más práctico es alrededor del entreno, en tomas de 30 a 40 g. Más de dos tomas al día ya suele ser señal de que conviene comer más comida real.": "If you take them, the most practical option is around training, in servings of 30 to 40 g. More than two servings a day is usually a sign you should eat more real food.",
+ "¿Los carbohidratos engordan?": "Do carbs make you fat?",
+ "Engorda el total de calorías del día, no un alimento concreto. Los carbohidratos aportan 4 kcal por gramo, igual que la proteína. Si te cuadran las calorías, no pasa nada.": "It's the total calories for the day that matter, not one food. Carbs give 4 kcal per gram, the same as protein. If your calories add up, you're fine.",
+ "¿Puedo hacer una dieta baja en carbohidratos?": "Can I eat a low-carb diet?",
+ "Sí, se puede perder grasa con menos carbohidratos. Lo importante es la proteína alta y que las calorías del día cuadren con lo que buscas. Si tienes diabetes, consulta con tu médico antes de cambiar la dieta.": "Yes, you can lose fat with fewer carbs. What matters is high protein and daily calories that match your goal. If you have diabetes, check with your doctor before changing your diet.",
+ "¿Es mejor la dextrosa o la maltodextrina?": "Is dextrose or maltodextrin better?",
+ "Para la sala de pesas da igual: las dos son azúcares de absorción rápida. Elige la más barata o la que mejor te siente.": "For the weight room it makes little difference: both are fast-absorbing sugars. Pick the cheapest or the one that suits you best.",
+ "Mis carbohidratos": "My carbs",
+ "Ninguna": "None",
+ "lo que cubren las tomas": "what the servings cover",
+ ". No necesitas suplemento: la comida ya cubre el mínimo.": ". You don't need a supplement: food already covers the minimum.",
+ ", menos de media toma. Con un poco más de arroz, pan o fruta llegas.": ", less than half a serving. With a little more rice, bread or fruit you'll get there.",
+ "Más de 2 tomas al día ya es mucho azúcar: suele salir mejor comer más comida real.": "More than 2 servings a day is already a lot of sugar: eating more real food usually works better.",
+ "Los suplementos de carbohidratos suelen ser dextrosa o maltodextrina. La mayoría no los necesita. Si tienes diabetes o tomas medicación para la glucosa, consúltalo antes con tu médico.": "Carb supplements are usually dextrose or maltodextrin. Most people don't need them. If you have diabetes or take medication for blood sugar, check with your doctor first.",
+ "Alrededor del entreno, como te venga mejor.": "Around training, whichever suits you."
 };
   var R = [
  [
@@ -2024,6 +2064,34 @@
  [
   "^Cada batido aporta (\\d+) g de proteína\\.$",
   "Each shake gives $1 g of protein."
+ ],
+ [
+  "^(\\d+) tomas al día$",
+  "$1 servings a day"
+ ],
+ [
+  "^1 toma al día$",
+  "1 serving a day"
+ ],
+ [
+  "^para llegar a (\\d+) g al día · (\\d+) g por toma$",
+  "to reach $1 g a day · $2 g per serving"
+ ],
+ [
+  "^para tu mínimo\\. Con (\\d+) tomas de (\\d+) g los cubres\\. Alrededor del entreno, como te venga mejor\\.$",
+  "to reach your minimum. With $1 servings of $2 g you cover it. Around training, whichever suits you."
+ ],
+ [
+  "^para tu mínimo\\. Con 1 toma de (\\d+) g los cubres\\. Alrededor del entreno, como te venga mejor\\.$",
+  "to reach your minimum. With 1 serving of $1 g you cover it. Around training, whichever suits you."
+ ],
+ [
+  "^Mínimo de carbohidratos al día: (\\d+) g$",
+  "Daily carb minimum: $1 g"
+ ],
+ [
+  "^Cada toma aporta (\\d+) g de carbohidratos\\.$",
+  "Each serving gives $1 g of carbohydrates."
  ]
 ];
   var RR = R.map(function(r){ return [new RegExp(r[0]), r[1]]; });

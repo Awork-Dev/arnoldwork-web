@@ -475,6 +475,29 @@ HERRAMIENTAS += [
         ],
     },
     {
+        "pieza": "carbos",
+        "slug": "calculadora-carbohidratos-suplemento",
+        "grupo": "cuerpo",
+        "nombre": "Carbohidratos como suplemento",
+        "titulo": "Calculadora de carbohidratos como suplemento: cuántos gramos te faltan",
+        "descripcion": "Calcula cuántos gramos de carbohidratos te faltan al día según tu peso y tu entreno, y cuántas tomas de suplemento necesitas. Gratis y sin registro.",
+        "h1": "Calculadora de carbohidratos como suplemento",
+        "intro": "Mete tu peso, tu tipo de entreno y lo que ya comes, y te digo cuántos gramos de carbohidratos necesitas al día y cuántas tomas de suplemento cubren lo que falta. Sin polvos mágicos: la comida primero.",
+        "articulo": """
+<h2>Cuántos carbohidratos al día</h2>
+<p>Según tu entreno, la ACSM y la ISSN recomiendan entre <strong>3 y 5 g por kilo al día</strong> si entrenas con pesas unos 60 minutos, y entre <strong>5 y 7 g por kilo</strong> si haces deporte a diario de 1 a 3 horas. Es un rango: la calculadora usa el mínimo.</p>
+<h2>Cuándo tiene sentido el suplemento</h2>
+<p>La comida cubre casi siempre los carbohidratos: arroz, pasta, pan, patata, legumbres o fruta. Un suplemento (dextrosa o maltodextrina) solo ayuda si te cuesta llegar a la cifra o si quieres energía rápida alrededor del entreno.</p>
+<h2>Cómo tomarlos</h2>
+<p>Si los tomas, lo más práctico es alrededor del entreno, en tomas de 30 a 40 g. Más de dos tomas al día ya suele ser señal de que conviene comer más comida real.</p>
+""",
+        "faq": [
+            ("¿Los carbohidratos engordan?", "Engorda el total de calorías del día, no un alimento concreto. Los carbohidratos aportan 4 kcal por gramo, igual que la proteína. Si te cuadran las calorías, no pasa nada."),
+            ("¿Puedo hacer una dieta baja en carbohidratos?", "Sí, se puede perder grasa con menos carbohidratos. Lo importante es la proteína alta y que las calorías del día cuadren con lo que buscas. Si tienes diabetes, consulta con tu médico antes de cambiar la dieta."),
+            ("¿Es mejor la dextrosa o la maltodextrina?", "Para la sala de pesas da igual: las dos son azúcares de absorción rápida. Elige la más barata o la que mejor te siente."),
+        ],
+    },
+    {
         "pieza": "fecha",
         "slug": "cuando-llegare-a-mi-peso",
         "grupo": "cuerpo",
@@ -518,7 +541,7 @@ HERRAMIENTAS += [
 ]
 
 _ORDEN = ["rm", "rpe", "subir", "nivel", "puntos", "discos", "calentamiento",
-          "macros", "proteina", "batidos", "creatina", "grasa", "musculo", "fecha",
+          "macros", "proteina", "batidos", "carbos", "creatina", "grasa", "musculo", "fecha",
           "test", "rutina", "cuaderno", "sustituto", "volumen", "descansos", "tempo"]
 assert sorted(_ORDEN) == sorted(h["pieza"] for h in HERRAMIENTAS)
 HERRAMIENTAS.sort(key=lambda h: _ORDEN.index(h["pieza"]))
@@ -534,6 +557,7 @@ _CORTOS = {'rm': '1RM',
             'macros': 'Calorías y macros',
             'proteina': 'Proteína diaria',
             'batidos': 'Batidos de proteína',
+            'carbos': 'Carbohidratos',
             'creatina': 'Creatina',
             'fecha': '¿Cuándo llegaré?',
             'test': 'Test de rutina',

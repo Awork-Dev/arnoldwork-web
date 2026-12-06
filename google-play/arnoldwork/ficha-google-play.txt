@@ -5,12 +5,12 @@ NOMBRE (máx. 30)
 ArnoldWork: herramientas gym
 
 DESCRIPCIÓN BREVE (máx. 80)
-21 herramientas gratis para la sala de pesas: 1RM, discos, rutinas y cuaderno.
+22 herramientas gratis para la sala de pesas: 1RM, discos, rutinas y cuaderno.
 
 DESCRIPCIÓN COMPLETA
 Todo lo que te preguntas en la sala de pesas, resuelto en segundos y sin registrarte.
 
-ArnoldWork reúne 21 herramientas gratuitas para entrenar con cabeza, hechas por alguien que entra al gimnasio desde 1996.
+ArnoldWork reúne 22 herramientas gratuitas para entrenar con cabeza, hechas por alguien que entra al gimnasio desde 1996.
 
 💪 FUERZA
 • Tu máximo (1RM) y con qué peso entrenar cada porcentaje
@@ -20,7 +20,7 @@ ArnoldWork reúne 21 herramientas gratuitas para entrenar con cabeza, hechas por
 • Nivel de fuerza, RIR y RPE, puntos DOTS y Wilks
 
 🍗 NUTRICIÓN Y CUERPO
-• Calorías y macros, proteína, batidos de proteína y creatina
+• Calorías y macros, proteína, batidos de proteína, carbohidratos y creatina
 • Grasa corporal y FFMI
 • Cuánto músculo puedes ganar y cuándo llegarás a tu peso
 
@@ -46,12 +46,12 @@ NAME
 ArnoldWork: gym tools
 
 SHORT DESCRIPTION
-21 free weight-room tools: 1RM, plates, routines and a training log.
+22 free weight-room tools: 1RM, plates, routines and a training log.
 
 FULL DESCRIPTION
 Every question you ask yourself in the weight room, answered in seconds, no sign-up.
 
-ArnoldWork brings together 21 free tools to train smart, made by someone who has been lifting since 1996.
+ArnoldWork brings together 22 free tools to train smart, made by someone who has been lifting since 1996.
 
 💪 STRENGTH
 • Your one-rep max (1RM) and what weight to use for each percentage
@@ -60,7 +60,7 @@ ArnoldWork brings together 21 free tools to train smart, made by someone who has
 • Warm-up sets, strength level, RIR and RPE, DOTS and Wilks points
 
 🍗 NUTRITION AND BODY
-• Calories and macros, protein, protein shakes and creatine
+• Calories and macros, protein, protein shakes, carbs and creatine
 • Body fat and FFMI, muscle potential and goal date
 
 📋 PLAN AND LOG

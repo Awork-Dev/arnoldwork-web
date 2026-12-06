@@ -1619,6 +1619,38 @@
       sub: 'Mínimo de proteína al día: ' + ultBa.lo + ' g', lineas: ['Cada batido aporta ' + ultBa.pb + ' g de proteína.'], archivo: 'mis-batidos-arnoldwork.png' });
   });
 
+  /* ---------- carbohidratos como suplemento ---------- */
+  var CH = { gym: [3, 5], dia: [5, 7], res: [6, 10] };   // g por kilo al día (ACSM e ISSN): mínimo y máximo
+  var ultCh = null;
+  function calcCarbos(){
+    var p = num('chPeso'), ya = Math.max(0, num('chComida') || 0), por = parseInt($('chPorToma').value, 10) || 30, c = CH[$('chAct').value] || CH.gym;
+    var out = $('chOut'), sub = $('chSub'), tabla = $('chTabla'), txt = $('chTxt');
+    tabla.hidden = true; txt.textContent = ''; ultCh = null;
+    if(!(p > 0)){ out.textContent = '—'; out.appendChild(sub); sub.textContent = 'Mete tu peso'; return; }
+    var lo = Math.round(p * c[0] / 5) * 5;   // el mínimo de la pauta
+    var falta = Math.max(0, lo - ya), n = Math.round(falta / por);
+    out.textContent = n === 0 ? 'Ninguna' : n === 1 ? '1 toma al día' : n + ' tomas al día'; out.appendChild(sub);
+    sub.textContent = falta > 0 ? 'para llegar a ' + lo + ' g al día · ' + por + ' g por toma' : 'Con la comida de hoy ya llegas al mínimo';
+    var tb = tabla.querySelector('tbody'); tb.innerHTML = '';
+    var fila = function(a, b, c){ var tr = document.createElement('tr'); [a, b, c].forEach(function(v){ var td = document.createElement('td'); td.textContent = v; tr.appendChild(td); }); tb.appendChild(tr); };
+    fila('Mínimo del día', lo + ' g', 'lo que no debería faltar');
+    fila('Lo que ya comes', ya + ' g', 'con la comida');
+    fila('Lo que falta', falta + ' g', 'lo que cubren las tomas');
+    tabla.hidden = false;
+    if(falta === 0) txt.innerHTML = 'Con la comida ya llegas a <strong>' + lo + ' g</strong>. No necesitas suplemento: la comida ya cubre el mínimo.';
+    else if(n === 0) txt.innerHTML = 'Te faltan solo <strong>' + falta + ' g</strong>, menos de media toma. Con un poco más de arroz, pan o fruta llegas.';
+    else txt.innerHTML = 'Te faltan <strong>' + falta + ' g</strong> para tu mínimo. Con ' + n + ' toma' + (n > 1 ? 's' : '') + ' de ' + por + ' g los cubres. Alrededor del entreno, como te venga mejor.' +
+      (n > 2 ? '<br>Más de 2 tomas al día ya es mucho azúcar: suele salir mejor comer más comida real.' : '');
+    txt.innerHTML += '<br><br>Los suplementos de carbohidratos suelen ser dextrosa o maltodextrina. La mayoría no los necesita. Si tienes diabetes o tomas medicación para la glucosa, consúltalo antes con tu médico.';
+    ultCh = { lo: lo, n: n, por: por };
+  }
+  reg(calcCarbos, ['chPeso', 'chAct', 'chComida', 'chPorToma']);
+  on('chShare', 'click', function(){
+    if(!ultCh) return;
+    tarjeta({ titulo: 'Mis carbohidratos', grande: ultCh.n === 0 ? 'Ninguna' : ultCh.n === 1 ? '1 toma al día' : ultCh.n + ' tomas al día',
+      sub: 'Mínimo de carbohidratos al día: ' + ultCh.lo + ' g', lineas: ['Cada toma aporta ' + ultCh.por + ' g de carbohidratos.'], archivo: 'mis-carbohidratos-arnoldwork.png' });
+  });
+
   /* ---------- ¿cuándo llegaré a mi peso? ---------- */
   var RITMOS = { s: [0.5, 0.25], n: [0.75, 0.35], r: [1, 0.5] };   // % del peso por semana: [perder, ganar]
   var ultFe = null;
